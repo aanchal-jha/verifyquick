@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>VerifyQuick — Prototype</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>VerifyQuick</h1>
+    <p>Prototype — AI-powered tool to quickly flag potential misinformation and give short remediation steps.</p>
+  </header>
+
+  <main>
+    <section class="input">
+      <label for="claim">Paste the claim, post text, or article excerpt here:</label>
+      <textarea id="claim" placeholder="Paste text or a URL...">Vaccines caused 200,000 deaths last year!! Read more at unknownblog.example</textarea>
+      <div class="controls">
+        <button id="analyze">Analyze</button>
+        <button id="example">Load Example</button>
+        <button id="clear">Clear</button>
+      </div>
+    </section>
+
+    <section id="result" class="result hidden">
+      <h2>Result</h2>
+      <div id="scoreBox" class="scoreBox">
+        <div id="label" class="label"></div>
+        <div id="score" class="score"></div>
+      </div>
+      <div id="explanation" class="explanation"></div>
+      <div id="advice" class="advice"></div>
+      <div id="searches" class="searches"></div>
+      <div class="actions">
+        <button id="copyReport">Copy short report</button>
+        <button id="downloadReport">Download report</button>
+      </div>
+    </section>
+
+    <section class="how">
+      <h3>How this prototype works (quick)</h3>
+      <ul>
+        <li>Client-side heuristics analyze language (sensational words, ALL CAPS, exclamation marks).</li>
+        <li>Detects presence/absence of sources and common credibility signals.</li>
+        <li>Generates a confidence score and short remediation steps.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <small>Prototype for hackathon submission — includes source to be pushed to GitHub.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
